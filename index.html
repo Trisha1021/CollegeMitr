@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+  <title>Styled Page</title>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COLLEGEMITR - Dashboard</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <header class="header">
+            <div class="logo"><i class="fas fa-university"></i> COLLEGEMITR</div>
+            <div class="nav-tabs">
+                <div class="nav-tab active">Academics</div>
+                <div class="nav-tab active">Technical</div>
+                <div class="nav-tab active">Meetings</div>
+                
+            </div>
+            <div>
+                <i class="fas fa-search" style="margin-right: 20px; cursor: pointer;"></i>
+                <i class="fas fa-user-circle" style="font-size: 1.5rem; cursor: pointer;"></i>
+            </div>
+        </header>
+
+        <aside class="sidebar">
+            <div class="menu-title">Main Menu</div>
+            <div class="menu-item active">
+                <i class="fas fa-th-large"></i> Clubs
+            </div>
+            <div class="menu-item">
+                <i class="fas fa-question-circle"></i> Club Heads
+            </div>
+            <div class="menu-item">
+                <i class="fas fa-film"></i> Society
+            </div>
+            <div class="menu-item">
+                <i class="fas fa-brain"></i> Society Heads
+            </div>
+            
+            <div class="menu-title">Groups</div>
+            <div class="menu-item">
+                <i class="fas fa-users"></i> Friends 
+            </div>
+            <div class="menu-item">
+                <i class="fas fa-graduation-cap"></i> Syllabus
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <div class="section-title">Featured Clubs</div>
+            <div class="cards-grid">
+                <div class="card card-gradient">
+                    <h3>TechnoJam</h3>
+                    <p>Collaborate on projects and win prizes.</p>
+                    <button class="join-btn" style="background: var(--primary); color: white;">Join</button>
+                </div>
+                <div class="card">
+                    <h3>Sponsorship</h3>
+                    <p>Need wings ,  Come with new idea.</p>
+                    <button class="join-btn" style="background: var(--primary); color: white;">Join</button>
+                </div>
+                <div class="card">
+                    <h3>Cyber cell</h3>
+                    <p>Auditions open for freshers now.</p>
+                    <button class="join-btn" style="background: var(--primary); color: white;">Register</button>
+                </div>
+            </div>
+
+            <div class="section-title">Upcoming Events</div>
+            <div class="cards-grid">
+                <div class="card">
+                    <div style="height: 80px; background: #334155; border-radius: 8px; margin-bottom: 10px;"></div>
+                    <h3></h3>
+                    <p>FRESHERS PARTY.</p>
+                </div>
+                <div class="card">
+                    <div style="height: 80px; background: #334155; border-radius: 8px; margin-bottom: 10px;"></div>
+                    <h3>Unifest 2026</h3>
+                    <p>LETS NACHO.</p>
+                </div>
+            </div>
+        </main>
+
+        <aside class="right-panel">
+            <div class="notification-header">
+                <h3>Notifications</h3>
+                <div class="notification-badge">
+                    <i class="fas fa-bell"></i> 3 New
+                </div>
+            </div>
+
+            <div class="user-list">
+                <div class="user-item">
+                    <div class="avatar"><i class="fas fa-user"></i></div>
+                    <div>
+                        <p style="font-weight: 600;">Kafila</p>
+                        <p style="font-size: 0.8rem; color: var(--text-muted);">Posted an update</p>
+                    </div>
+                </div>
+                <div class="user-item">
+                    <div class="avatar" style="background: #ec4899;"><i class="fas fa-user"></i></div>
+                    <div>
+                        <p style="font-weight: 600;">G-post</p>
+                        <p style="font-size: 0.8rem; color: var(--text-muted);">Alert: Event moved</p>
+                    </div>
+                </div>
+                <div class="user-item">
+                    <div class="avatar" style="background: #f59e0b;"><i class="fas fa-user"></i></div>
+                    <div>
+                        <p style="font-weight: 600;">Actors Club</p>
+                        <p style="font-size: 0.8rem; color: var(--text-muted);">Shared a file</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <div class="mitra-ai-container">
+        <div class="chat-window" id="chatWindow">
+            <div class="chat-header">
+                <span>Mitra AI</span>
+                <i class="fas fa-times" style="cursor: pointer;" onclick="toggleChat()"></i>
+            </div>
+            <div class="chat-body">
+                <div class="chat-bubble">
+                    Hello! I am Mitra AI. How can I assist you with your studies today?
+                </div>
+                <div class="option-btn">
+                    <i class="fas fa-file-alt"></i> Need PYQ for Questions
+                </div>
+                <div class="option-btn">
+                    <i class="fas fa-book"></i> Academic Support
+                </div>
+                <div class="option-btn">
+                    <i class="fas fa-calendar"></i> Upcoming Exam Dates
+                </div>
+            </div>
+        </div>
+
+        <div class="chat-trigger" onclick="toggleChat()">
+            <i class="fas fa-robot robot-icon"></i>
+            <span>Mitra AI</span>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
